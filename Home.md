@@ -1,6 +1,6 @@
 # Studie Teknik Noter til 10 steps
 
-I dette wiki har jeg skrævet noter til Thomas Franks 10 Steps bog.
+I dette wiki har jeg lavet noter til Thomas Franks 10 Steps bog.
  
 #### Step 1 
 
@@ -31,9 +31,11 @@ Der bliver nævt nogen metoder til hvordan man kan tage noter fx
 
 ##### The Outline Method
 • Main ideas are at the top level
+
 ◦ Supporting details become nested
-◦ Eventually you build an organized, hierarchical outline of the
-material
+
+◦ Eventually you build an organized, hierarchical outline of the material
+
 • This is pretty meta
 
 ##### The Cornell Method
@@ -52,23 +54,40 @@ come up with your own ideas, examples, and
 connections.” - Scott Young
 
 • Connect terms and ideas with arrows
+
 • Deliberately write things down in your own words
+
 • Create backlinks - links ideas back to related terms and details mentioned
 earlier in the lecture
 
 ##### The “Write on the Slides” Method
 I call this the “lazy man’s approach to note-taking,” but in reality it’s just
 efficient; if 80% of the information is already available for you to take home,
-10 Steps to Earning Awesome Grades (While Studying Less)
-16
 then you can save a lot of time by simply adding personal notes and references
 on top of it instead of going through the effort of writing your notes from scratch.
  
 #### Step 3
 
+Step 3 hedder GET MORE OUT OF YOUR TEXTBOOKS 
 
+Here’s the thing about assigned reading: you can’t do all of it. And you
+probably shouldn’t.
+1. The professor will cover the same material in class, or…
+2. You won’t ever be tested on it
+
+Readings can be separated into different categories:
+1. Primary readings
+2. Secondary readings
+
+Primary readings generally include the required textbook for the class
+
+Secondary readings are things like smaller books, articles the professor wants
+you to read
 
 #### Step 4
+
+Step 4 hedder PLAN LIKE A GENERAL
+
 
 #### Step 5
 
