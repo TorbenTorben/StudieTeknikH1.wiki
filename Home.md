@@ -80,7 +80,6 @@ Readings can be separated into different categories:
 2. Secondary readings
 
 Primary readings generally include the required textbook for the class
-
 Secondary readings are things like smaller books, articles the professor wants
 you to read
 
