@@ -1,3 +1,8 @@
-# Welcome to the StudieTeknikH1 wiki!
-## 
-### Welcome to the StudieTeknikH1 wiki!
+# Studie Teknik Noter til 10 steps
+
+I dette wiki har jeg skrævet noter til Thomas Franks 10 Steps bog.
+ 
+## Step 1 
+
+### Step 2
+
