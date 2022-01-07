@@ -29,7 +29,7 @@ Dette step handler om at man skal tage bedre noter, og om hvordan man gør det,
 
 Der bliver nævt nogen metoder til hvordan man kan tage noter fx
 
-##### The Outline Method
+**The Outline Method**
 • Main ideas are at the top level
 
 ◦ Supporting details become nested
@@ -38,15 +38,15 @@ Der bliver nævt nogen metoder til hvordan man kan tage noter fx
 
 • This is pretty meta
 
-##### The Cornell Method
+**The Cornell Method**
 1. The Cue column
 2. The Note-taking column
 3. The Summary column
 
-##### The Mind Map Method
+**The Mind Map Method**
 Denne methode går ud på bruge mind maps og anbefaler at man kan bruge noget der heder [Coggle.](https://coggle.it/)
 
-##### The Flow Method
+**The Flow Method**
 “Flow-based notetaking is a creative process, not a
 recording process. Instead of just writing down
 what the professor argues, you’re also going to
@@ -60,7 +60,7 @@ connections.” - Scott Young
 • Create backlinks - links ideas back to related terms and details mentioned
 earlier in the lecture
 
-##### The “Write on the Slides” Method
+**The “Write on the Slides” Method**
 I call this the “lazy man’s approach to note-taking,” but in reality it’s just
 efficient; if 80% of the information is already available for you to take home,
 then you can save a lot of time by simply adding personal notes and references
