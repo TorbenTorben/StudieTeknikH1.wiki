@@ -383,7 +383,34 @@ At this stage, you’re looking through your paper for things like:
 
 • Formatting errors
 
-
 #### Step 10
 
-Step 10 hedder
+Step 10 hedder MAKE GROUP PROJECTS SUCK LESS
+
+Utilizing the in-class time for this first meeting well can make your project go so much more smoothly.
+
+• Everyone in the group is already present
+
+• The details of the project are fresh in everyone’s mind
+
+• Any relevant hand-outs haven’t had time to be lost yet
+
+Other things you’ll want to do:
+
+• Set up the collaboration and communication systems you’ll be using (I’ll
+go over my recommendations in a later section).
+
+• Have everyone candidly tell the group what their strengths, weaknesses,
+likes, dislikes, etc. are.
+
+• Discuss goals for the project and, if you have enough details and time,
+create some rough project milestones. If you’re suitably Machiavellian,
+you’ll structure your deadlines ahead of schedule to take advantage of the
+psychology of urgency. If you’re suitably nerdy, you might even start
+creating Gantt charts.
+
+• Assign initial tasks to your group members based on their strengths and
+preferences. Some might be ok with taking on more work if it’s work they
+prefer, so if that one dude wants to do all the coding and none of the
+paper, it’s probably a good idea to let him.
+
