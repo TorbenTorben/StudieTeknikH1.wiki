@@ -97,8 +97,11 @@ On this planning day, you’ll look at your tasks
 You’ll probably have academic tasks:
 
 • Reading assignments
+
 • Homework
+
 • Exam studying
+
 • Group project work
 
 and you’ll also have non-academic tasks. Examples:
@@ -286,11 +289,100 @@ yourself do anything else.
 
 #### Step 8
 
-Step 8 hedder
+Step 8 hedder STUDY SMARTER
+
+**Step 1: Gather Your Materials**
+
+These include:
+
+• Your syllabus, assuming it includes assignments/readings/test details
+
+• Class handouts
+
+• Lecture slides, if they’re available to you
+
+• Your own notes
+
+• Homework assignments
+
+• Your textbook
+
+**Step 2: Identify What’s Important and Build a Study Guide**
+
+**Step 3: Get to Studying**
+
+Emphasize Active Learning
+work out hard problems, recalling previous information. This is called Active Learning
+
+**How to Study Math (and Similar Subjects)**
+
+tips I have for your math studies:
+
+1. Learn to notice your confusion
+2. Understand, don’t memorize
+3. Do. The. Math
 
 #### Step 9
 
-Step 9 hedder
+Step 9 hedder WRITE BETTER PAPERS
+
+**Do a Brain Dump**
+
+• Everything you know about the topic
+
+• Questions you have
+
+• Points you think you might like to cover
+
+• Outside sources you’d like to research
+
+• Quotes from others that come to mind
+
+the next major task you’ll be undertaking is research.
+However, you should first take some time to do two things:
+
+1. Develop a well-defined focus for your paper
+2. Come up with several guiding questions that you’d like to answer
+
+This research process is a simple algorithm:
+
+1. Find sources
+2. Make personal copies of all sources
+3. Annotate the material
+4. Decide if you’re done
+
+**Write an Awful First Draft**
+
+Earnest Hemingway didn’t say:
+“Write drunk; edit sober.”
+
+**Edit Ruthlessly**
+
+I see editing as a two-phase process. In the first phase, you need to answer the
+really important questions:
+
+• Does my paper have good narrative flow?
+
+• Do I have a clear main idea, and does that idea match up with the
+assignment?
+
+• Does each section back up the main idea in a meaningful way?
+
+• Is each section filled out with ample research?
+
+• What can be removed or stated in a simpler, better manner?
+
+on to the second phase of editing: technical edits.
+At this stage, you’re looking through your paper for things like:
+
+• Spelling and grammar mistakes
+
+• Badly structured sentences
+
+• Sentences or paragraphs that don’t sound right
+
+• Formatting errors
+
 
 #### Step 10
 
