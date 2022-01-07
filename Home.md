@@ -87,15 +87,167 @@ you to read
 
 Step 4 hedder PLAN LIKE A GENERAL
 
+A successful student doesn’t spend very much time on this problem at all
+because they know how to effectively split their time between their Planning
+mode and their Doing Mode (which I like to call Robot Mode instead).
+
+Sunday should be your planning day.
+On this planning day, you’ll look at your tasks
+
+You’ll probably have academic tasks:
+• Reading assignments
+• Homework
+• Exam studying
+• Group project work
+
+and you’ll also have non-academic tasks. Examples:
+• Getting your resume reviewed
+• Writing a cover letter for a job
+• Setting up a meeting with your advisor
+• Buying a new notebook from the bookstore
+• Filling out your FAFSA
+• Hitting the gym (Do you even lift?)
+
+When it comes to managing your work, there are only two contexts that you
+need to concern yourself with:
+• High thought-intensity work
+• Low thought-intensity work
+
+Hofstadter’s Law, aptly named, states:
+“It always takes longer than you expect, even when
+you take into account Hofstadter’s Law.”
+
+Pavlina’s Fudge Ratio acknowledges the Planning Fallacy and offers up a simple
+process for fixing it:
+1. Write down a list of tasks you need to do.
+2. Put an “off-the-cuff” time estimate on each one.
+3. As you finish tasks, write down the actual amount of time they took.
+4. Divide the actual task time by your estimate to get your Fudge Ratio.
 
 #### Step 5
 
+Step 5 hedder BUILD YOUR OPTIMAL STUDY ENVIRONMENT
+
+This step will help you optimize your environment in four major ways:
+• Finding the best study location
+• Selecting great study music/noise
+• Limiting real-world distractions
+• Limiting technological distractions
+
+the most important aspects of a study location is the vibe
+If the people around me are working diligently, then I feel more motivated to work
+For that reason, I’m a huge fan of studying and working at libraries, coffee
+shops, and co-working
+
+“music” you can study with:
+• Music with vocals
+• Purely instrumental music
+• Ambient noise
+• White noise (or pink/brown noise
+
+When limiting real-world distractions the best thing you can do is:
+• Build up a strong tolerance for saying no to fun things
+• Make it difficult for them to contact you
+
+When it comes to technology, probably the worst distraction you face is the
+vastness of the internet. The best way to prevent yourself from wasting time
+online is to **block your access to the places where you waste it.** Plain and
+simple.
+
 #### Step 6
+
+Step 6 hedder FIGHT ENTROPY AND STAY ORGANIZED
+
+learn how to organize your files properly. I committed
+to doing this when I started college, and as a result…
+• I’ve never lost an important file since starting college
+• I’ve never been in a situation where I didn’t have access to an important
+file (thanks to Dropbox)
+• It takes me almost no time at all to locate any file I need
+
+I have notebooks for:
+• Articles, podcast notes, and video ideas
+• Large guides and book outlines (this book started as an outline in
+Evernote)
+• Speaking notes and resources
+• Testimonials and reader questions
+• Various notes from website changes and other technical stuff
+
+Entropy is defined as a general decline into disorder.
+
+This “entropy” increases friction, makes it harder for you to see what needs to be
+done, and generally slows you down. Trying to work within messy, high-entropy
+systems is the equivalent to trying to run through a field of waist-high molasses.
+
+That’s why you must fight the entropy. Use your Sunday planning sessions not
+only to create an overall plan for the week, but to keep your task management
+and file organization systems well-organized. Run through a regular checklist:
+• If you’ve saved files to your desktop in a hurry, move them to where they
+belong
+• Organize Evernote documents if you’ve sent raw ones from Drafts or
+entered them hurriedly into a default notebook
+• Finish, delete, or re-schedule tasks that are left in your task management
+system
+• Keep your backpack and room organized
 
 #### Step 7
 
+Step 7 hedder DEFEAT PROCRASTINATION
+
+The #1 reason people procrastinate is this simple string of five words:
+“I don’t feel like it.”
+
+Now, I never say those five words alone anymore; instead, I
+say,
+“I don’t feel like it - but I’m going to do it anyway.”
+
+Can you actually quantify your motivation levels? According to Temporal
+Motivation Theory, you can.
+![](https://commoncog.com/blog/content/images/2019/07/Paper.Commonplace.47.png)
+
+Now let’s break down each of the components on the right side:
+• Expectancy: Your perceived odds of being able to complete the task and
+get the reward. How confident are you that you can succeed?
+• Value: How valuable the task’s reward is to you. Do you really care about
+what you’ll get when you finish?
+• Impulsiveness: How likely you are to get sidetracked. For me, this could
+be rewritten as: How close am I to people who are playing Smash Bros?
+• Delay: The time it’ll take to achieve the task and get the reward. This may
+be defined by a hard deadline/due date, or it may be defined simply by
+how long it’ll likely take you to do the work required.
+
+if you’re experiencing a lack of motivation, you need to do one of three things:
+• Increase your expectancy - do something that increases your confidence
+in being able to complete the task.
+• Increase the task’s value - make the reward greater, or tweak the process
+of doing the work in order to make it more enjoyable.
+• Decrease your impulsiveness - figure out how to avoid distractions,
+remain focused, and work diligently.
+
+Luke Muehlhauser when he finds himself procrastinating he:
+1. Notice you’re procrastinating. Deliberately state it to yourself, “I am
+procrastinating right now.”
+2. Try to guess which part of the equation is causing you trouble. Are you
+feeling impulsive? Does the reward not motivate you? Are you not feeling
+up to the task?
+3. Find a way to fix that problem area.
+
+Use the Pomodoro Technique
+To use this technique, follow these steps:
+1. Commit to focusing on one task
+2. Set a timer for 25 minutes
+3. During that time, do as much work as you can on the task. Don’t let
+yourself do anything else.
+4. After the timer rings, give yourself a short break (3-5 minutes)
+
 #### Step 8
+
+Step 8 hedder
 
 #### Step 9
 
+Step 9 hedder
+
 #### Step 10
+
+Step 10 hedder
