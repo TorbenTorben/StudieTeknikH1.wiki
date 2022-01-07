@@ -97,11 +97,8 @@ On this planning day, you’ll look at your tasks
 You’ll probably have academic tasks:
 
 • Reading assignments
-
 • Homework
-
 • Exam studying
-
 • Group project work
 
 and you’ll also have non-academic tasks. Examples:
