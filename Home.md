@@ -414,3 +414,25 @@ preferences. Some might be ok with taking on more work if it’s work they
 prefer, so if that one dude wants to do all the coding and none of the
 paper, it’s probably a good idea to let him.
 
+**Avoid the Bystander Effect**
+
+**“I’m sure someone else will take care of it,” said
+everyone ever.**
+
+
+**your group needs an editor**
+Someone should be assigned to collect all the finished components and integrate them nicely together.
+
+This editor should pay attention to:
+
+• Writing style and voice (it can be different, but not drastically different,
+from group member to group member)
+
+• Transitions and consistently between the intro and outro
+
+• Other formatting consistency
+
+• Slide layout/design
+
+• Making sure each member shows up to presentation day dressed at a
+similar level
